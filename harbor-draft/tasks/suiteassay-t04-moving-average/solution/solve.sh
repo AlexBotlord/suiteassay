@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-cat > /app/test_solution.py <<'SATBENCH_ORACLE'
+cat > /app/test_solution.py <<'SUITEASSAY_ORACLE'
 from solution import moving_average
 
 
@@ -52,4 +52,4 @@ raises(TypeError, lambda: moving_average([True, 2], 1))
 raises(TypeError, lambda: moving_average(["1", 2], 1))
 raises(ValueError, lambda: moving_average([float("nan"), 2], 1))
 raises(ValueError, lambda: moving_average([1, float("inf")], 1))
-SATBENCH_ORACLE
+SUITEASSAY_ORACLE

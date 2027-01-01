@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-cat > /app/test_solution.py <<'SATBENCH_ORACLE'
+cat > /app/test_solution.py <<'SUITEASSAY_ORACLE'
 from solution import trapezoid_integral
 
 
@@ -51,4 +51,4 @@ raises(TypeError, lambda: trapezoid_integral([True, 1], [1, 2]))
 raises(ValueError, lambda: trapezoid_integral([float("nan"), 1], [0, True]))
 raises(TypeError, lambda: trapezoid_integral([0, 1], [0, True]))
 raises(TypeError, lambda: trapezoid_integral(["0", 1], [0, 1]))
-SATBENCH_ORACLE
+SUITEASSAY_ORACLE

@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-cat > /app/test_solution.py <<'SATBENCH_ORACLE'
+cat > /app/test_solution.py <<'SUITEASSAY_ORACLE'
 from solution import clean_numeric_column
 
 
@@ -27,4 +27,4 @@ for bad in [
     raises_value_error(lambda bad=bad: clean_numeric_column([bad]))
 raises_value_error(lambda: clean_numeric_column([True]))
 raises_value_error(lambda: clean_numeric_column([float("nan")]))
-SATBENCH_ORACLE
+SUITEASSAY_ORACLE

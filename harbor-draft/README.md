@@ -10,7 +10,7 @@ This directory adapts the five SuiteAssay v0.1 seed tasks to the task structure 
 - **F1, alternative divergence.** `t01`: underscores and residual whitespace after removing `$`/`,` are explicitly rejected in all implementations, and the spec states the decimal literal grammar (residual-space cases found by Vera's fuzz pass at 04:00 UTC are fixed). `t03`: both alternatives now sum in the same explicit sequential `+=` order as the reference (no `statistics.fmean` or built-in `sum`). `t04`: the running-sum alternative was replaced by per-window slice `sum(...)` matching the reference. `t05`: both alternatives use the same left-to-right sequential accumulation and term expression as the reference (no `math.fsum`). `../equivalence_check.py` compares reference vs both alternatives on 22,177 deterministic valid/invalid cases (including 20,000 t01 character-level fuzz strings): 0 mismatches.
 - **F2, validation precedence.** Specs state the validation order; `t05` alternatives now match the reference order (length -> xs -> ys -> monotonicity), and combined-invalid regression cases were added to the internal validation suites.
 - **F3, verifier isolation.** `tests/verify.py` now supports `--require-sandbox` and `tests/test.sh` passes it. When running as root, the verifier chmods `/app`, `/tests`, and the `/logs/verifier` output directory to root-only, hides the reference/spec during grading, runs each candidate under uid/gid 10001 with a separate scratch HOME/TMPDIR, suppresses output, and kills the whole process group on timeout; it fails closed (reward 0) if root or sandbox setup is unavailable. Local validation here runs as non-root and neither exercises privilege dropping nor Docker; see limitations below.
-- **F4, scope.** These are 5 tiny synthetic tasks, not a frontier benchmark; remain internal until independent audit and eligibility/consent exist.
+- **F4, scope.** These are 5 tiny synthetic tasks, not a frontier benchmark; remain a research seed, not a validated benchmark, until independent audit and eligibility/consent exist.
 
 ## Layout
 - `tasks/<slug>/` — one draft Harbor task per SuiteAssay source task.
@@ -19,7 +19,7 @@ This directory adapts the five SuiteAssay v0.1 seed tasks to the task structure 
 - `tasks/<slug>/tests/verify.py` — runs the agent test file as a standalone Python script in a fresh temp directory for each candidate; writes `/logs/verifier/reward.txt` and `/logs/verifier/suiteassay-summary.json`.
 - `build_draft.py` — reproducible generator from the five `../tasks/*` source tasks.
 - `validate_draft.py` — syntax/structure checks and local verifier simulation; writes `validation-results.json` and this README's table.
-- `validation-results.json` — full local results (2027-01-01T12:30:47Z).
+- `validation-results.json` — full local results (2027-01-01T13:54:04Z).
 
 ## Local simulation results (no Harbor/Docker available here)
 | Task | Oracle (mutants, alternatives → reward) | NOP reward | Weak suite (mutants, alternatives → reward) |

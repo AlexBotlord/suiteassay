@@ -44,7 +44,7 @@ def ast_ok(path: Path) -> bool:
 def run_verifier(
     pkg: Path, test_file: Path, tag: str, extra_args: tuple[str, ...] = ()
 ) -> tuple[str, dict]:
-    with tempfile.TemporaryDirectory(prefix="satbench-validate-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="suiteassay-validate-") as tmp:
         tmp_path = Path(tmp)
         reward_file = tmp_path / f"{tag}.reward"
         summary_file = tmp_path / f"{tag}.summary.json"
@@ -109,12 +109,12 @@ def main() -> int:
         assert sha256(pkg / "environment" / "spec.md") == sha256(src / "spec.md")
         # Oracle solve.sh payload must equal the internal validation suite and must pass with reward 1.
         solve = (pkg / "solution" / "solve.sh").read_text()
-        match = re.search(r"cat > /app/test_solution.py <<'SATBENCH_ORACLE'\n(.*?)SATBENCH_ORACLE\n", solve, re.S)
+        match = re.search(r"cat > /app/test_solution.py <<'SUITEASSAY_ORACLE'\n(.*?)SUITEASSAY_ORACLE\n", solve, re.S)
         assert match, f"bad solve.sh heredoc in {slug}"
         oracle_payload = match.group(1)
         validation_text = (src / "validation" / "test_contract.py").read_text()
         assert oracle_payload == validation_text, f"oracle payload mismatch in {slug}"
-        with tempfile.TemporaryDirectory(prefix="satbench-oracle-") as tmp:
+        with tempfile.TemporaryDirectory(prefix="suiteassay-oracle-") as tmp:
             oracle_file = Path(tmp) / "oracle.py"
             oracle_file.write_text(oracle_payload)
             oracle_reward, oracle = run_verifier(pkg, oracle_file, "oracle")
@@ -139,7 +139,7 @@ def main() -> int:
 
     # The verifier must fail closed when sandboxing is required but unavailable.
     check_pkg = HERE / "tasks" / next(iter(TASK_SOURCES))
-    with tempfile.TemporaryDirectory(prefix="satbench-sandbox-check-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="suiteassay-sandbox-check-") as tmp:
         dummy = Path(tmp) / "oracle.py"
         dummy.write_text("assert True\n")
         sb_reward, sb_summary = run_verifier(
@@ -173,7 +173,7 @@ This directory adapts the five SuiteAssay v0.1 seed tasks to the task structure 
 - **F1, alternative divergence.** `t01`: underscores and residual whitespace after removing `$`/`,` are explicitly rejected in all implementations, and the spec states the decimal literal grammar (residual-space cases found by Vera's fuzz pass at 04:00 UTC are fixed). `t03`: both alternatives now sum in the same explicit sequential `+=` order as the reference (no `statistics.fmean` or built-in `sum`). `t04`: the running-sum alternative was replaced by per-window slice `sum(...)` matching the reference. `t05`: both alternatives use the same left-to-right sequential accumulation and term expression as the reference (no `math.fsum`). `../equivalence_check.py` compares reference vs both alternatives on 22,177 deterministic valid/invalid cases (including 20,000 t01 character-level fuzz strings): 0 mismatches.
 - **F2, validation precedence.** Specs state the validation order; `t05` alternatives now match the reference order (length -> xs -> ys -> monotonicity), and combined-invalid regression cases were added to the internal validation suites.
 - **F3, verifier isolation.** `tests/verify.py` now supports `--require-sandbox` and `tests/test.sh` passes it. When running as root, the verifier chmods `/app`, `/tests`, and the `/logs/verifier` output directory to root-only, hides the reference/spec during grading, runs each candidate under uid/gid 10001 with a separate scratch HOME/TMPDIR, suppresses output, and kills the whole process group on timeout; it fails closed (reward 0) if root or sandbox setup is unavailable. Local validation here runs as non-root and neither exercises privilege dropping nor Docker; see limitations below.
-- **F4, scope.** These are 5 tiny synthetic tasks, not a frontier benchmark; remain internal until independent audit and eligibility/consent exist.
+- **F4, scope.** These are 5 tiny synthetic tasks, not a frontier benchmark; remain a research seed, not a validated benchmark, until independent audit and eligibility/consent exist.
 
 ## Layout
 - `tasks/<slug>/` — one draft Harbor task per SuiteAssay source task.

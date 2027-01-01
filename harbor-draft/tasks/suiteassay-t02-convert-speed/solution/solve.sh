@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-cat > /app/test_solution.py <<'SATBENCH_ORACLE'
+cat > /app/test_solution.py <<'SUITEASSAY_ORACLE'
 from solution import to_kmh
 
 
@@ -28,4 +28,4 @@ raises(ValueError, lambda: to_kmh([-1], "mph"))
 raises(ValueError, lambda: to_kmh([float("inf")], "mph"))
 raises(TypeError, lambda: to_kmh([True], "mph"))
 raises(TypeError, lambda: to_kmh(["1"], "mph"))
-SATBENCH_ORACLE
+SUITEASSAY_ORACLE

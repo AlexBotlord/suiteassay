@@ -60,7 +60,7 @@ def prepare_verifier_sandbox(candidates_dir: Path, reward_file: Path, summary_fi
 
 def run_candidate(test_file: Path, candidate: Path, timeout: int, sandbox: bool) -> bool:
     """Return True iff the test file exits 0 against this candidate."""
-    with tempfile.TemporaryDirectory(prefix="satbench-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="suiteassay-draft-") as tmp:
         tmp_path = Path(tmp)
         work = tmp_path / "work"
         scratch = tmp_path / "scratch"

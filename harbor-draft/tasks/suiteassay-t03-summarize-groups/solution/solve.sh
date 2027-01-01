@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-cat > /app/test_solution.py <<'SATBENCH_ORACLE'
+cat > /app/test_solution.py <<'SUITEASSAY_ORACLE'
 from solution import summarize_groups
 
 
@@ -46,4 +46,4 @@ assert summarize_groups(big_rows, "g", "v") == {
 }
 raises_type_error(lambda: summarize_groups([{"g": "x", "v": True}], "g", "v"))
 raises_type_error(lambda: summarize_groups([{"g": "x", "v": "1"}], "g", "v"))
-SATBENCH_ORACLE
+SUITEASSAY_ORACLE

@@ -28,7 +28,7 @@ TIMEOUT_SECONDS = 5.0
 
 def run_test_file(candidate: Path, test_file: Path) -> tuple[str, str]:
     """Return (status, combined_output). status in pass/fail/timeout."""
-    with tempfile.TemporaryDirectory(prefix="satbench_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="suiteassay_") as tmp:
         tmp_path = Path(tmp)
         shutil.copyfile(candidate, tmp_path / "solution.py")
         shutil.copyfile(test_file, tmp_path / test_file.name)

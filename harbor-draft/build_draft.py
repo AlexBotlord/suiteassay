@@ -205,7 +205,7 @@ def prepare_verifier_sandbox(candidates_dir: Path, reward_file: Path, summary_fi
 
 def run_candidate(test_file: Path, candidate: Path, timeout: int, sandbox: bool) -> bool:
     """Return True iff the test file exits 0 against this candidate."""
-    with tempfile.TemporaryDirectory(prefix="satbench-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="suiteassay-draft-") as tmp:
         tmp_path = Path(tmp)
         work = tmp_path / "work"
         scratch = tmp_path / "scratch"
@@ -383,8 +383,8 @@ SOLVE_SH = '''#!/bin/bash
 
 set -euo pipefail
 
-cat > /app/test_solution.py <<'SATBENCH_ORACLE'
-@@ORACLE_TESTS@@SATBENCH_ORACLE
+cat > /app/test_solution.py <<'SUITEASSAY_ORACLE'
+@@ORACLE_TESTS@@SUITEASSAY_ORACLE
 '''
 
 
@@ -437,7 +437,7 @@ def build() -> list[str]:
         for i, path in enumerate(alts, 1):
             shutil.copy(path, cand_dir / f"a{i}.py")
         oracle = (src / "validation" / "test_contract.py").read_text()
-        if "SATBENCH_ORACLE" in oracle:
+        if "SUITEASSAY_ORACLE" in oracle:
             raise SystemExit(f"{spec['src']}: oracle delimiter collision")
         solve = fill(SOLVE_SH, GUID=guid, ORACLE_TESTS=oracle)
         (dest / "solution" / "solve.sh").write_text(solve)
