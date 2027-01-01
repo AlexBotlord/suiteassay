@@ -1,0 +1,9 @@
+SuiteAssay v0.1 prototype — suite: tests
+task                               mutants  killed  kill_rate  alts  false_fail  ff_rate
+t01_clean_numeric_column                 8       3      37.5%     2           0     0.0%
+t02_convert_speed                        8       4      50.0%     2           0     0.0%
+t03_summarize_groups                     8       2      25.0%     2           0     0.0%
+t04_moving_average                       8       4      50.0%     2           0     0.0%
+t05_trapezoid_integral                   8       3      37.5%     2           0     0.0%
+------------------------------------------------------------------------------------
+TOTAL                                   40      16      40.0%    10           0     0.0%

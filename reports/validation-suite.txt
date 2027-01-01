@@ -1,0 +1,9 @@
+SuiteAssay v0.1 prototype — suite: validation
+task                               mutants  killed  kill_rate  alts  false_fail  ff_rate
+t01_clean_numeric_column                 8       8     100.0%     2           0     0.0%
+t02_convert_speed                        8       8     100.0%     2           0     0.0%
+t03_summarize_groups                     8       8     100.0%     2           0     0.0%
+t04_moving_average                       8       8     100.0%     2           0     0.0%
+t05_trapezoid_integral                   8       8     100.0%     2           0     0.0%
+------------------------------------------------------------------------------------
+TOTAL                                   40      40     100.0%    10           0     0.0%

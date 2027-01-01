@@ -1,0 +1,327 @@
+{
+  "environment": {
+    "docker_daemon": false,
+    "harbor_installed": false,
+    "note": "Local simulation only as non-root; no Harbor/Docker execution was possible, so the uid-10001 privilege-drop path was not exercised.",
+    "sandbox_fail_closed_nonroot_check": {
+      "error": "sandbox required but verifier is not running as root",
+      "reward": 0.0,
+      "reward_file": "0"
+    },
+    "sandbox_mode_local": "local-nonroot-no-isolation",
+    "verifier_euid": 994
+  },
+  "generated_at_utc": "2027-01-01T12:30:47Z",
+  "tasks": {
+    "suiteassay-t01-clean-numeric-column": {
+      "nop": {
+        "alternatives_passed": 0,
+        "alternatives_total": 2,
+        "error": "missing or empty /app/test_solution.py",
+        "mutants_killed": 0,
+        "mutants_total": 8,
+        "per_candidate": {},
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": false
+      },
+      "nop_reward_file": "0",
+      "oracle": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 8,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "killed",
+          "m04": "killed",
+          "m05": "killed",
+          "m06": "killed",
+          "m07": "killed",
+          "m08": "killed"
+        },
+        "reward": 1.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "oracle_reward_file": "1",
+      "source_task": "t01_clean_numeric_column",
+      "weak": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 3,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "survived",
+          "m02": "survived",
+          "m03": "killed",
+          "m04": "survived",
+          "m05": "killed",
+          "m06": "survived",
+          "m07": "survived",
+          "m08": "killed"
+        },
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "weak_reward_file": "0"
+    },
+    "suiteassay-t02-convert-speed": {
+      "nop": {
+        "alternatives_passed": 0,
+        "alternatives_total": 2,
+        "error": "missing or empty /app/test_solution.py",
+        "mutants_killed": 0,
+        "mutants_total": 8,
+        "per_candidate": {},
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": false
+      },
+      "nop_reward_file": "0",
+      "oracle": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 8,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "killed",
+          "m04": "killed",
+          "m05": "killed",
+          "m06": "killed",
+          "m07": "killed",
+          "m08": "killed"
+        },
+        "reward": 1.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "oracle_reward_file": "1",
+      "source_task": "t02_convert_speed",
+      "weak": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 4,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "survived",
+          "m04": "killed",
+          "m05": "survived",
+          "m06": "survived",
+          "m07": "survived",
+          "m08": "killed"
+        },
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "weak_reward_file": "0"
+    },
+    "suiteassay-t03-summarize-groups": {
+      "nop": {
+        "alternatives_passed": 0,
+        "alternatives_total": 2,
+        "error": "missing or empty /app/test_solution.py",
+        "mutants_killed": 0,
+        "mutants_total": 8,
+        "per_candidate": {},
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": false
+      },
+      "nop_reward_file": "0",
+      "oracle": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 8,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "killed",
+          "m04": "killed",
+          "m05": "killed",
+          "m06": "killed",
+          "m07": "killed",
+          "m08": "killed"
+        },
+        "reward": 1.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "oracle_reward_file": "1",
+      "source_task": "t03_summarize_groups",
+      "weak": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 2,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "survived",
+          "m02": "survived",
+          "m03": "survived",
+          "m04": "killed",
+          "m05": "survived",
+          "m06": "survived",
+          "m07": "killed",
+          "m08": "survived"
+        },
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "weak_reward_file": "0"
+    },
+    "suiteassay-t04-moving-average": {
+      "nop": {
+        "alternatives_passed": 0,
+        "alternatives_total": 2,
+        "error": "missing or empty /app/test_solution.py",
+        "mutants_killed": 0,
+        "mutants_total": 8,
+        "per_candidate": {},
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": false
+      },
+      "nop_reward_file": "0",
+      "oracle": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 8,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "killed",
+          "m04": "killed",
+          "m05": "killed",
+          "m06": "killed",
+          "m07": "killed",
+          "m08": "killed"
+        },
+        "reward": 1.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "oracle_reward_file": "1",
+      "source_task": "t04_moving_average",
+      "weak": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 4,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "killed",
+          "m04": "survived",
+          "m05": "survived",
+          "m06": "survived",
+          "m07": "survived",
+          "m08": "killed"
+        },
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "weak_reward_file": "0"
+    },
+    "suiteassay-t05-trapezoid-integral": {
+      "nop": {
+        "alternatives_passed": 0,
+        "alternatives_total": 2,
+        "error": "missing or empty /app/test_solution.py",
+        "mutants_killed": 0,
+        "mutants_total": 8,
+        "per_candidate": {},
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": false
+      },
+      "nop_reward_file": "0",
+      "oracle": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 8,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "killed",
+          "m04": "killed",
+          "m05": "killed",
+          "m06": "killed",
+          "m07": "killed",
+          "m08": "killed"
+        },
+        "reward": 1.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "oracle_reward_file": "1",
+      "source_task": "t05_trapezoid_integral",
+      "weak": {
+        "alternatives_passed": 2,
+        "alternatives_total": 2,
+        "mutants_killed": 3,
+        "mutants_total": 8,
+        "per_candidate": {
+          "a1": "passed",
+          "a2": "passed",
+          "m01": "killed",
+          "m02": "killed",
+          "m03": "killed",
+          "m04": "survived",
+          "m05": "survived",
+          "m06": "survived",
+          "m07": "survived",
+          "m08": "survived"
+        },
+        "reward": 0.0,
+        "sandbox_enforced": false,
+        "sandbox_mode": "local-nonroot-no-isolation",
+        "test_file_present": true
+      },
+      "weak_reward_file": "0"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+t01_clean_numeric_column: 20428 cases, PASS
+t02_convert_speed: 411 cases, PASS
+t03_summarize_groups: 509 cases, PASS
+t04_moving_average: 414 cases, PASS
+t05_trapezoid_integral: 415 cases, PASS
+TOTAL: 22177 cases, 0 mismatches

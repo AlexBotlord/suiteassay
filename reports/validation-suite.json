@@ -1,0 +1,335 @@
+{
+  "tests": "validation",
+  "tasks": [
+    {
+      "task": "t01_clean_numeric_column",
+      "reference": "pass",
+      "mutants_total": 8,
+      "mutants_killed": 8,
+      "kill_rate": 1.0,
+      "alternatives_total": 2,
+      "false_failures": 0,
+      "false_failure_rate": 0.0,
+      "mutants": [
+        {
+          "name": "m01",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m02",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m03",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m04",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m05",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m06",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m07",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m08",
+          "status": "fail",
+          "killed": true
+        }
+      ],
+      "alternatives": [
+        {
+          "name": "a1",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        },
+        {
+          "name": "a2",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        }
+      ]
+    },
+    {
+      "task": "t02_convert_speed",
+      "reference": "pass",
+      "mutants_total": 8,
+      "mutants_killed": 8,
+      "kill_rate": 1.0,
+      "alternatives_total": 2,
+      "false_failures": 0,
+      "false_failure_rate": 0.0,
+      "mutants": [
+        {
+          "name": "m01",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m02",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m03",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m04",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m05",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m06",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m07",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m08",
+          "status": "fail",
+          "killed": true
+        }
+      ],
+      "alternatives": [
+        {
+          "name": "a1",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        },
+        {
+          "name": "a2",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        }
+      ]
+    },
+    {
+      "task": "t03_summarize_groups",
+      "reference": "pass",
+      "mutants_total": 8,
+      "mutants_killed": 8,
+      "kill_rate": 1.0,
+      "alternatives_total": 2,
+      "false_failures": 0,
+      "false_failure_rate": 0.0,
+      "mutants": [
+        {
+          "name": "m01",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m02",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m03",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m04",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m05",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m06",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m07",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m08",
+          "status": "fail",
+          "killed": true
+        }
+      ],
+      "alternatives": [
+        {
+          "name": "a1",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        },
+        {
+          "name": "a2",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        }
+      ]
+    },
+    {
+      "task": "t04_moving_average",
+      "reference": "pass",
+      "mutants_total": 8,
+      "mutants_killed": 8,
+      "kill_rate": 1.0,
+      "alternatives_total": 2,
+      "false_failures": 0,
+      "false_failure_rate": 0.0,
+      "mutants": [
+        {
+          "name": "m01",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m02",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m03",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m04",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m05",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m06",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m07",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m08",
+          "status": "fail",
+          "killed": true
+        }
+      ],
+      "alternatives": [
+        {
+          "name": "a1",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        },
+        {
+          "name": "a2",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        }
+      ]
+    },
+    {
+      "task": "t05_trapezoid_integral",
+      "reference": "pass",
+      "mutants_total": 8,
+      "mutants_killed": 8,
+      "kill_rate": 1.0,
+      "alternatives_total": 2,
+      "false_failures": 0,
+      "false_failure_rate": 0.0,
+      "mutants": [
+        {
+          "name": "m01",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m02",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m03",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m04",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m05",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m06",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m07",
+          "status": "fail",
+          "killed": true
+        },
+        {
+          "name": "m08",
+          "status": "fail",
+          "killed": true
+        }
+      ],
+      "alternatives": [
+        {
+          "name": "a1",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        },
+        {
+          "name": "a2",
+          "status": "pass",
+          "false_failure": false,
+          "output": ""
+        }
+      ]
+    }
+  ]
+}

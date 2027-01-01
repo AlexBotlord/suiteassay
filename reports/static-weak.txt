@@ -1,0 +1,8 @@
+Static audit — suite: tests
+tasks/t01_clean_numeric_column/tests/test_weak.py              asserts= 3 tautologies=0  ok
+tasks/t02_convert_speed/tests/test_weak.py                     asserts= 2 tautologies=0  ok
+tasks/t03_summarize_groups/tests/test_weak.py                  asserts= 1 tautologies=0  ok
+tasks/t04_moving_average/tests/test_weak.py                    asserts= 2 tautologies=0  ok
+tasks/t05_trapezoid_integral/tests/test_weak.py                asserts= 2 tautologies=0  ok
+------------------------------------------------------------------------------------------
+TOTAL files=5 assertions=10 tautologies=0 flagged_files=0

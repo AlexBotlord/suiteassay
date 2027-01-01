@@ -1,0 +1,8 @@
+Static audit — suite: validation
+tasks/t01_clean_numeric_column/validation/test_contract.py     asserts= 5 tautologies=0  ok
+tasks/t02_convert_speed/validation/test_contract.py            asserts= 7 tautologies=0  ok
+tasks/t03_summarize_groups/validation/test_contract.py         asserts= 5 tautologies=0  ok
+tasks/t04_moving_average/validation/test_contract.py           asserts= 7 tautologies=0  ok
+tasks/t05_trapezoid_integral/validation/test_contract.py       asserts= 7 tautologies=0  ok
+------------------------------------------------------------------------------------------
+TOTAL files=5 assertions=31 tautologies=0 flagged_files=0

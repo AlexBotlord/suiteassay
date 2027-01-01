@@ -1,0 +1,33 @@
+{
+  "generated_at_utc": "2027-01-01T12:32:09Z",
+  "python": "3.12.3",
+  "tasks": {
+    "t01_clean_numeric_column": {
+      "cases": 20428,
+      "mismatches": [],
+      "ok": true
+    },
+    "t02_convert_speed": {
+      "cases": 411,
+      "mismatches": [],
+      "ok": true
+    },
+    "t03_summarize_groups": {
+      "cases": 509,
+      "mismatches": [],
+      "ok": true
+    },
+    "t04_moving_average": {
+      "cases": 414,
+      "mismatches": [],
+      "ok": true
+    },
+    "t05_trapezoid_integral": {
+      "cases": 415,
+      "mismatches": [],
+      "ok": true
+    }
+  },
+  "total_cases": 22177,
+  "total_mismatches": 0
+}
