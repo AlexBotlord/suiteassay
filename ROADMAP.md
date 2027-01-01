@@ -10,6 +10,7 @@ See [README.md](README.md) for what is implemented and tested today, and for the
 - Local runner, static baseline, reference-vs-alternatives equivalence check (22,177 deterministic cases) and a Harbor-layout design draft validated only by local simulation.
 - Reproducible local checks via `python3 scripts/check_seed.py`.
 - AI-agent peer review documented in [AI-REVIEW.md](AI-REVIEW.md); no independent human audit or real Docker/Harbor execution yet.
+- Methodology and proposed (not yet pre-registered) evaluation protocol: [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Design principles we intend to keep
 

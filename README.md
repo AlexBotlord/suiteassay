@@ -28,6 +28,7 @@ A suite that kills many mutants but rejects a correct alternative is not a stron
 - `harbor-draft/` — a design draft adapting all five tasks to the public Kaggle Harbor starter layout. **Not run under real Harbor or Docker here.** Local verifier simulation: oracle 1.0, NOP 0.0, weak suite 0.0 on every task.
 - `scripts/check_seed.py` — one-command local reproduction of all seed checks (no network).
 - `CONTRIBUTING.md` — contribution scope, evidence rules and licensing.
+- `METHODOLOGY.md` — what the seed implements and the proposed (not yet pre-registered) evaluation protocol.
 - `ROADMAP.md` — proposed validation and expansion direction; not a promise of dates or funding.
 - `.github/` — issue templates (reproducibility report, task proposal) and pull-request template.
 - `reports/` — generated local reports and summary.
