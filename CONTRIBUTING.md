@@ -20,7 +20,13 @@ SuiteAssay is an early research seed (v0.1), not a validated benchmark or a fini
 
 ## Before opening a pull request
 
-Run the same checks as CI from the repository root:
+Run the one-command seed check from the repository root:
+
+```bash
+python3 scripts/check_seed.py
+```
+
+Or run the individual checks:
 
 ```bash
 python3 runner.py --tests validation        # expect 40/40 mutants, 0/10 false failures
