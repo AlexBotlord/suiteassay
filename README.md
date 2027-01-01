@@ -26,6 +26,8 @@ A suite that kills many mutants but rejects a correct alternative is not a stron
 - `static_audit.py` — deliberately minimal heuristic baseline (assertion count, tautologies, assertion-free tests); not a quality proof.
 - `equivalence_check.py` — exact differential checks comparing reference and both alternatives on 22,177 deterministic valid/invalid cases (including 20,000 character-level t01 fuzz strings).
 - `harbor-draft/` — a design draft adapting all five tasks to the public Kaggle Harbor starter layout. **Not run under real Harbor or Docker here.** Local verifier simulation: oracle 1.0, NOP 0.0, weak suite 0.0 on every task.
+- `scripts/check_seed.py` — one-command local reproduction of all seed checks (no network).
+- `CONTRIBUTING.md` — contribution scope, evidence rules and licensing.
 - `reports/` — generated local reports and summary.
 - `AI-REVIEW.md` — note on the separate AI-agent review of this seed.
 - `LICENSE` (MIT for code) and `DATA-LICENSE` (CC0 1.0 for synthetic task data).

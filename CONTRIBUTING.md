@@ -36,7 +36,7 @@ python3 static_audit.py --tests validation  # expect 0 tautologies / 0 flagged f
 python3 harbor-draft/validate_draft.py      # local simulation only; no Docker/Harbor
 ```
 
-Keep changes focused, explain what you changed and why, and include exact commands/results for any claim. If a change alters expected numbers, update the documentation and CI expectations in the same pull request.
+Keep changes focused, explain what you changed and why, and include exact commands/results for any claim. If a change alters expected numbers, update the documentation and the documented check expectations in the same pull request.
 
 ## Evidence and disclosure rules
 
