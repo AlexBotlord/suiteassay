@@ -28,6 +28,8 @@ A suite that kills many mutants but rejects a correct alternative is not a stron
 - `harbor-draft/` — a design draft adapting all five tasks to the public Kaggle Harbor starter layout. **Not run under real Harbor or Docker here.** Local verifier simulation: oracle 1.0, NOP 0.0, weak suite 0.0 on every task.
 - `scripts/check_seed.py` — one-command local reproduction of all seed checks (no network).
 - `CONTRIBUTING.md` — contribution scope, evidence rules and licensing.
+- `ROADMAP.md` — proposed validation and expansion direction; not a promise of dates or funding.
+- `.github/` — issue templates (reproducibility report, task proposal) and pull-request template.
 - `reports/` — generated local reports and summary.
 - `AI-REVIEW.md` — note on the separate AI-agent review of this seed.
 - `LICENSE` (MIT for code) and `DATA-LICENSE` (CC0 1.0 for synthetic task data).
@@ -97,4 +99,4 @@ The review found real problems in an earlier revision — floating-point diverge
 
 ## Feedback
 
-Public feedback is welcome via GitHub Issues on this repository. No email address is published. This is a research prototype, not a paid product.
+Public feedback is welcome via GitHub Issues on this repository using the reproducibility-report or task-proposal templates. No email address is published. This is a research prototype, not a paid product.
