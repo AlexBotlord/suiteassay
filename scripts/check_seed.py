@@ -49,7 +49,14 @@ def main() -> int:
     )
     print("  weak example suites: 16/40 mutants, 0/10 false failures [OK]")
 
-    out = run([sys.executable, "equivalence_check.py"])
+    # equivalence_check.py rewrites reports/equivalence-check.json (including a
+    # timestamp), so run it on a temporary copy to keep the working tree clean.
+    with tempfile.TemporaryDirectory(prefix="suiteassay-check-") as tmp:
+        tmp_path = Path(tmp)
+        shutil.copytree(ROOT / "tasks", tmp_path / "tasks")
+        shutil.copy2(ROOT / "equivalence_check.py", tmp_path / "equivalence_check.py")
+        (tmp_path / "reports").mkdir()
+        out = run([sys.executable, str(tmp_path / "equivalence_check.py")], cwd=tmp_path)
     expect(
         "TOTAL: 22177 cases, 0 mismatches" in out,
         "equivalence check should report 22,177 cases and 0 mismatches",
