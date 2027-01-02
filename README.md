@@ -33,6 +33,7 @@ A suite that kills many mutants but rejects a correct alternative is not a stron
 - `.github/` — issue templates (reproducibility report, task proposal) and pull-request template.
 - `reports/` — generated local reports and summary.
 - `AI-REVIEW.md` — note on the separate AI-agent review of this seed.
+- `CITATION.cff` — citation metadata for this repository.
 - `LICENSE` (MIT for code) and `DATA-LICENSE` (CC0 1.0 for synthetic task data).
 
 ## Quick start

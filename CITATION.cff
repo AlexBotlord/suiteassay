@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use SuiteAssay, please cite this repository using the metadata below.
+  Project Lead: Alexandr Nikolski (Independent Researcher and Project Lead).
+type: software
+title: "SuiteAssay: an open seed benchmark for measuring test-writing by AI coding agents"
+abstract: >-
+  SuiteAssay is an open seed benchmark for measuring test-writing quality by AI
+  coding agents. The v0.1 seed contains five small synthetic Python tasks, 40
+  seeded semantic mutants and 10 correct alternative implementations. Research
+  and software engineering were performed by AI agents under the oversight of
+  the Project Lead, Alexandr Nikolski (Independent Researcher and Project
+  Lead); see README.md and AI-REVIEW.md for the AI disclosure and limitations.
+authors:
+  - family-names: Nikolski
+    given-names: Alexandr
+    affiliation: "Independent Researcher and Project Lead"
+version: "0.1.0"
+date-released: "2027-01-01"
+url: "https://github.com/AlexBotlord/suiteassay"
+repository-code: "https://github.com/AlexBotlord/suiteassay"
+license:
+  - MIT
+  - CC0-1.0
+keywords:
+  - benchmark
+  - test-writing
+  - mutation testing
+  - AI coding agents
+  - software testing
