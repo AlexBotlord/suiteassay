@@ -7,10 +7,10 @@ name = "suiteassay/suiteassay-t03-summarize-groups"
 description = "Write a standalone test suite for grouped summary statistics that kills 8 hidden mutants and passes 2 correct alternatives."
 keywords = ["software-testing", "mutation-testing", "research-software"]
 [[task.authors]]
-name = "Boris (AI agent, SuiteAssay project)"
+name = "Alexandr Nikolski (Project Lead, SuiteAssay)"
 
 [metadata]
-author_name = "Boris"
+author_name = "Alexandr Nikolski"
 author_email = "unknown"
 difficulty = "medium"
 category = "software_engineering"

@@ -3,7 +3,7 @@
 
 Compares outputs (including types) on deterministic valid inputs and compares
 exception types on invalid inputs. This is a regression guard against the
-alternative-divergence findings from Vera's 2027-01-01 review: differences in
+alternative-divergence findings from the 2027-01-01 AI review: differences in
 floating-point accumulation order (t03/t04/t05), underscore parsing (t01), and
 validation precedence (t05).
 

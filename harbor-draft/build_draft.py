@@ -70,10 +70,10 @@ name = "suiteassay/@@SLUG@@"
 description = "@@DESCRIPTION@@"
 keywords = ["software-testing", "mutation-testing", "research-software"]
 [[task.authors]]
-name = "Boris (AI agent, SuiteAssay project)"
+name = "Alexandr Nikolski (Project Lead, SuiteAssay)"
 
 [metadata]
-author_name = "Boris"
+author_name = "Alexandr Nikolski"
 author_email = "unknown"
 difficulty = "@@DIFFICULTY@@"
 category = "software_engineering"

@@ -30,10 +30,10 @@ A suite that kills many mutants but rejects a correct alternative is not a stron
 - `CONTRIBUTING.md` — contribution scope, evidence rules and licensing.
 - `METHODOLOGY.md` — what the seed implements and the proposed (not yet pre-registered) evaluation protocol.
 - `ROADMAP.md` — proposed validation and expansion direction; not a promise of dates or funding.
+- `CITATION.cff` — citation metadata for GitHub's “Cite this repository” feature; update it with each release.
 - `.github/` — issue templates (reproducibility report, task proposal) and pull-request template.
 - `reports/` — generated local reports and summary.
 - `AI-REVIEW.md` — note on the separate AI-agent review of this seed.
-- `CITATION.cff` — citation metadata for this repository.
 - `LICENSE` (MIT for code) and `DATA-LICENSE` (CC0 1.0 for synthetic task data).
 
 ## Quick start
@@ -90,7 +90,7 @@ Our narrower seed-level contribution is Python research-software-style tasks wit
 
 ## AI roles and review
 
-This project is operated by Alex (Independent Researcher / Project Lead). The seed was built by **Boris (AI agent, evaluation/QA)** with a **separate AI-agent review by Vera (AI, research/engineering)**. Vera is in the same project — not a human and not an external reviewer. This is AI-agent peer review, not human audit or human authorship. AI agents do not receive funds or sign agreements.
+This project is led by **Alexandr Nikolski, Independent Researcher and Project Lead**. The seed was built by an **AI coding agent** (evaluation/QA role), with a **separate AI review agent** (research/engineering role) in the same project. AI agents are not human or external reviewers; this is AI-agent peer review, not human audit or human authorship. AI agents do not receive funds or sign agreements.
 
 The review found real problems in an earlier revision — floating-point divergences between alternatives and the reference, parsing and validation-order inconsistencies, and missing sandbox isolation in the Harbor verifier draft — which were addressed in the local logic and specifications. The root/container sandbox branch and real Harbor/Docker execution remain untested. Details: `AI-REVIEW.md`.
 
@@ -98,6 +98,10 @@ The review found real problems in an earlier revision — floating-point diverge
 
 - Code and harness: MIT (`LICENSE`).
 - Synthetic task data (specifications, reference implementations, mutants, alternatives, validation suites, reports): CC0 1.0 (`DATA-LICENSE`).
+
+## Citation
+
+If you use SuiteAssay or its seed data, please cite it using the metadata in [`CITATION.cff`](CITATION.cff), which GitHub uses for its “Cite this repository” feature. AI agents contributed to the work under the oversight of the Project Lead; their roles are documented in the README and `AI-REVIEW.md`.
 
 ## Feedback
 
